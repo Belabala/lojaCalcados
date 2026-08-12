@@ -1,0 +1,206 @@
+[
+  {
+    "id": 1,
+    "nome": "HQ TRACE",
+    "categoria": "Plataforma",
+    "preco": 849.00,
+    "imagem": "imagens/produtos/hq-trace.jpg",
+    "cores": ["#0A0A0C"],
+    "tamanhos": [37, 38, 39, 40, 41, 42],
+    "destaque": true,
+    "descricao": "Derby de plataforma em couro sintético laminado, com gravação a laser que desenha ramificações finas sobre o cabedal. Sola lug alta para tração máxima e amarrio duplo em cadarço encerado.",
+    "specs": {
+      "peso": "312 g",
+      "cabedal": "Couro sintético laminado com gravação a laser",
+      "entressola": "Plataforma EVA multicamada, 4,5 cm",
+      "solado": "Borracha lug, tração multidirecional"
+    }
+  },
+  {
+    "id": 2,
+    "nome": "HQ FORGE",
+    "categoria": "Boots",
+    "preco": 1090.00,
+    "imagem": "imagens/produtos/hq-forge.jpg",
+    "cores": ["#0A0A0C"],
+    "tamanhos": [38, 39, 40, 41, 42, 43],
+    "destaque": true,
+    "descricao": "Bota motociclista em couro legítimo curtido, com painéis articulados fechados por zíper duplo e fivela metálica ajustável na cana. Acabamento envelhecido à mão, sola tratora resistente a óleo.",
+    "specs": {
+      "peso": "540 g",
+      "cabedal": "Couro legítimo curtido, acabamento envelhecido",
+      "entressola": "Palmilha em EVA denso",
+      "solado": "Borracha resistente a óleo e abrasão"
+    }
+  },
+  {
+    "id": 3,
+    "nome": "HQ ARC",
+    "categoria": "Salto",
+    "preco": 720.00,
+    "imagem": "imagens/produtos/hq-arc.jpg",
+    "cores": ["#3B2417"],
+    "tamanhos": [34, 35, 36, 37, 38, 39],
+    "destaque": false,
+    "descricao": "Ankle boot de bico quadrado em couro liso marrom profundo, salto bloco vazado que retoma a linguagem geométrica da coleção. Zíper interno na cana para calce rápido.",
+    "specs": {
+      "peso": "398 g",
+      "cabedal": "Couro liso",
+      "entressola": "Salto bloco vazado, 7 cm",
+      "solado": "Borracha antiderrapante"
+    }
+  },
+  {
+    "id": 4,
+    "nome": "HQ WEAVE",
+    "categoria": "Lifestyle",
+    "preco": 780.00,
+    "imagem": "imagens/produtos/hq-weave.jpg",
+    "cores": ["#7FA8A3", "#8B4A2B", "#C97B3D"],
+    "tamanhos": [37, 38, 39, 40, 41],
+    "destaque": true,
+    "descricao": "Sneaker de cabedal misto: painéis de tapeçaria artesanal em contraste com couro gravado em relevo. Cadarços em algodão cru e sola translúcida deixam à mostra a construção interna.",
+    "specs": {
+      "peso": "289 g",
+      "cabedal": "Tapeçaria artesanal + couro gravado em relevo",
+      "entressola": "EVA leve",
+      "solado": "Borracha translúcida"
+    }
+  },
+  {
+    "id": 5,
+    "nome": "HQ CHARM",
+    "categoria": "Edição Especial",
+    "preco": 990.00,
+    "imagem": "imagens/produtos/hq-charm.jpg",
+    "cores": ["#4A2E1E", "#C9A227"],
+    "tamanhos": [34, 35, 36, 37, 38],
+    "destaque": false,
+    "descricao": "Edição limitada em couro envernizado marrom com apliques metálicos banhados a ouro na língua e no cadarço. Acompanha caixa colecionável numerada.",
+    "specs": {
+      "peso": "276 g",
+      "cabedal": "Couro envernizado",
+      "entressola": "EVA leve",
+      "solado": "Borracha, baixo relevo"
+    }
+  },
+  {
+    "id": 6,
+    "nome": "HQ DRIFT",
+    "categoria": "Inverno",
+    "preco": 1150.00,
+    "imagem": "imagens/produtos/hq-drift.jpg",
+    "cores": ["#EDE3D3", "#7A5C3E"],
+    "tamanhos": [36, 37, 38, 39, 40],
+    "destaque": true,
+    "descricao": "Bota de inverno forrada em shearling sintético, cano solto e puxador em couro com pingente geométrico. Plataforma em borracha lug para terrenos irregulares e frio intenso.",
+    "specs": {
+      "peso": "612 g",
+      "cabedal": "Shearling sintético + couro",
+      "entressola": "Forro térmico, plataforma 3,5 cm",
+      "solado": "Borracha lug, alta resistência ao frio"
+    }
+  },
+  {
+    "id": 7,
+    "nome": "HQ INDIGO",
+    "categoria": "Lifestyle",
+    "preco": 699.00,
+    "imagem": "imagens/produtos/hq-indigo.jpg",
+    "cores": ["#2B4A6B", "#B08D57"],
+    "tamanhos": [38, 39, 40, 41, 42, 43],
+    "destaque": false,
+    "descricao": "Sneaker em denim lavado com cadarço de corda trançada e ferragens em latão envelhecido. Costuras contrastantes reforçam as zonas de maior atrito.",
+    "specs": {
+      "peso": "298 g",
+      "cabedal": "Denim lavado com reforços em couro",
+      "entressola": "EVA moldado",
+      "solado": "Borracha, padrão espinha de peixe"
+    }
+  },
+  {
+    "id": 8,
+    "nome": "HQ RUNNER",
+    "categoria": "Running",
+    "preco": 899.00,
+    "imagem": "imagens/produtos/hq-runner.jpg",
+    "cores": ["#F5F6F8", "#1B2A4A"],
+    "tamanhos": [37, 38, 39, 40, 41, 42, 43],
+    "destaque": true,
+    "descricao": "Silhueta de corrida com sobreposições em camadas e cabedal em mesh respirável. Entressola dupla densidade absorve impacto sem abrir mão do perfil leve.",
+    "specs": {
+      "peso": "268 g",
+      "cabedal": "Mesh respirável com overlays em TPU",
+      "entressola": "EVA dupla densidade",
+      "solado": "Borracha, alta aderência"
+    }
+  },
+  {
+    "id": 9,
+    "nome": "HQ SLIDE",
+    "categoria": "Mules",
+    "preco": 560.00,
+    "imagem": "imagens/produtos/hq-slide.jpg",
+    "cores": ["#5C3A21"],
+    "tamanhos": [35, 36, 37, 38, 39],
+    "destaque": false,
+    "descricao": "Mule de tira única em couro legítimo costurado à mão, sobre plataforma robusta que equilibra conforto e altura. Acabamento em couro envelhecido tom sobre tom.",
+    "specs": {
+      "peso": "342 g",
+      "cabedal": "Couro legítimo, tira costurada",
+      "entressola": "Plataforma EVA, 5 cm",
+      "solado": "Borracha antiderrapante"
+    }
+  },
+  {
+    "id": 10,
+    "nome": "HQ WRAP",
+    "categoria": "Anabela",
+    "preco": 630.00,
+    "imagem": "imagens/produtos/hq-wrap.jpg",
+    "cores": ["#0A0A0C", "#D8C7A1"],
+    "tamanhos": [35, 36, 37, 38, 39, 40],
+    "destaque": true,
+    "descricao": "Anabela em camurça com fitas de amarrar no tornozelo e plataforma revestida em corda de juta trançada. Fechamento por laço ajustável na cana.",
+    "specs": {
+      "peso": "410 g",
+      "cabedal": "Camurça com fitas de amarrar",
+      "entressola": "Anabela em corda de juta trançada, 12 cm",
+      "solado": "Borracha antiderrapante"
+    }
+  },
+  {
+    "id": 11,
+    "nome": "HQ FLUFF",
+    "categoria": "Slide",
+    "preco": 349.00,
+    "imagem": "imagens/produtos/hq-fluff.jpg",
+    "cores": ["#0A0A0C"],
+    "tamanhos": [35, 36, 37, 38, 39, 40],
+    "destaque": false,
+    "descricao": "Slide de pelúcia sintética macia sobre base moldada, pensado para uso doméstico e recuperação pós-treino. Palmilha anatômica com leve caimento.",
+    "specs": {
+      "peso": "198 g",
+      "cabedal": "Pelúcia sintética",
+      "entressola": "EVA moldada anatômica",
+      "solado": "Borracha antiderrapante"
+    }
+  },
+  {
+    "id": 12,
+    "nome": "HQ THONG",
+    "categoria": "Rasteira",
+    "preco": 289.00,
+    "imagem": "imagens/produtos/hq-thong.jpg",
+    "cores": ["#2B2019"],
+    "tamanhos": [35, 36, 37, 38, 39, 40],
+    "destaque": false,
+    "descricao": "Rasteira minimalista em tiras finas e base arredondada, acabamento fosco tom marrom-escuro. Corte contínuo, sem costuras aparentes.",
+    "specs": {
+      "peso": "112 g",
+      "cabedal": "Tiras em material sintético fosco",
+      "entressola": "EVA moldada",
+      "solado": "Borracha lisa"
+    }
+  }
+]
